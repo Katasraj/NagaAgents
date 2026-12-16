@@ -1,13 +1,16 @@
 https://github.com/KSRAJUSIR
 
+source .venv/bin/activate
 ---------------------------------------------------------------------------------------------------------------------
 git push -u origin main what is -u here
 
 -u is short for --set-upstream. It links your local main branch to origin/main on GitHub.
 
-After you've run it once, you can use plain git push and git pull on that branch without naming the remote and branch each time. Git also uses the link in git status to tell you things like "Your branch is ahead of 'origin/main' by 2 commits."
+After you've run it once, you can use plain git push and git pull on that branch without naming the remote and branch each time.
+Git also uses the link in git status to tell you things like "Your branch is ahead of 'origin/main' by 2 commits."
 
-You only need -u the first time you push a branch. After that, git push is enough. It does no harm to repeat it. If you ever want to check the link, git branch -vv shows which remote branch each local branch tracks.
+You only need -u the first time you push a branch. After that, git push is enough. It does no harm to repeat it.
+If you ever want to check the link, git branch -vv shows which remote branch each local branch tracks.
 
 ---------------------------------------------------------------------------------------------------------------------
 

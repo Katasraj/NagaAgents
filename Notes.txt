@@ -1,0 +1,20 @@
+prompt for 1st test case:
+Generate a Playwright Python test case for the given scenario in "tests" directory: scenario: navigate to www.bing.com, verify the title of the webpage as "Search - Microsoft Bing" . Give the scenario name as a testcase name. I dont want any understanding documents to be created , just create a program for me
+
+2nd prompt:  this is for saucedemo.com login fucnitonality
+Generate a Playwright Python test case for the given scenario in "tests" directory:
+Scenario: navigate to www.saucedemo.com, enter username as "standard_user", enter password as "secret_sauce", click on login button
+validate the homepage URL as "https://www.saucedemo.com/inventory.html" and wait for 5 seconds and then terminate the execution
+Give the scenario name as a testcase name. I dont want any understanding documents to be created , just create a program for me
+
+3rd prompt:
+Scenario: navigate to "https://www.bing.com/account/general?ru=" in the SafeSearch settings Select Strict radio button and wait for 5 seconds
+
+4th prompt:
+Scenario:
+1.Navigate to https://www.hdfc.com/
+2.In the homepage, on the header section, click on Blogs link
+3.Switch to newly opened window
+4.On the DISCLAIMER popup, click on CONTINUE button
+5.In the newly opened window, In the header section, there is a Search icon, click on it
+6.wait for 5 seconds and then terminate the execution
